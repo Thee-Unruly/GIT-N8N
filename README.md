@@ -52,7 +52,7 @@ When you activate the workflow in n8n, it will automatically create a webhook on
 
 1.  Go to your repository's `Settings` -> `Webhooks`.
 2.  Verify that a new webhook has been created that points to your n8n instance.
-3.  Ensure the "Push" event is selected under the webhook's settings.
+3.  Ensure the "Push" event is selected under the webhook's settings
 
 ### 3. Finalize the Workflow Nodes
 
