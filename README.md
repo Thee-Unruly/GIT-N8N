@@ -65,6 +65,4 @@ When you activate the workflow in n8n, it will automatically create a webhook on
     * **Commit SHA**: `{{$json.body.after}}` (This is crucial for commenting on the correct commit).
     * **Comment Body**: This should be the output of your AI service node.
 
-## Usage
 
-Once the workflow is activated, simply push a new commit to your monitored branch on GitHub. The workflow will automatically trigger, and within a few moments, you will see a new comment with an AI-generated code review on your commit.
